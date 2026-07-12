@@ -1,0 +1,73 @@
+/* Write your CSS code here. */
+.app-container {
+  min-height: 100vh;
+  background-color: #ffeeee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.feedback-container {
+  background-color: #ffffff;
+  width: 80%;
+  max-width: 700px;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+}
+
+.heading {
+  color: #0f172a;
+  font-size: 28px;
+}
+
+.emoji-list {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  padding: 0;
+}
+
+.emoji-item {
+  margin: 20px;
+}
+
+.emoji-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.emoji-image {
+  width: 70px;
+  height: 70px;
+}
+
+.emoji-name {
+  color: #1e293b;
+  font-size: 18px;
+}
+
+.thankyou-container {
+  background-color: #ffffff;
+  width: 80%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.love-emoji {
+  width: 80px;
+}
+
+.thankyou-heading {
+  color: #0f172a;
+  font-size: 30px;
+}
+
+.thankyou-description {
+  color: #1e293b;
+  font-size: 18px;
+}
