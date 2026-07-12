@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-feedback-app/static/css/main.54ad3c8e.css",
+    "main.js": "/react-feedback-app/static/js/main.6bc202e5.js",
+    "index.html": "/react-feedback-app/index.html",
+    "main.54ad3c8e.css.map": "/react-feedback-app/static/css/main.54ad3c8e.css.map",
+    "main.6bc202e5.js.map": "/react-feedback-app/static/js/main.6bc202e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54ad3c8e.css",
+    "static/js/main.6bc202e5.js"
+  ]
+}
