@@ -39,6 +39,124 @@ Instead, it will copy all the configuration files and the transitive dependencie
 
 You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
+# 😊 Feedback Application
+
+## 📌 Overview
+
+The Feedback Application is a simple and interactive web application built using **HTML, CSS, and JavaScript**. It allows users to select their feedback and displays a thank-you message after submission, providing a smooth and user-friendly experience.
+
+---
+
+## ✨ Features
+
+- 😊 Multiple feedback options
+- ✅ Thank-you message after submission
+- 🎨 Clean and responsive user interface
+- ⚡ Interactive functionality using JavaScript
+- 📱 Mobile-friendly design
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## 📂 Project Structure
+
+```text
+Feedback_Application/
+│── index.html
+│── feedback.css
+│── feedback.js
+└── README.md
+```
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Supraja-1401/Feedback_Application.git
+```
+
+2. Open the project folder.
+
+3. Open **index.html** in your preferred web browser.
+
+**OR**
+
+Use the **Live Server** extension in Visual Studio Code.
+
+---
+
+## 🎯 Features Included
+
+- Display multiple feedback choices
+- Capture user feedback selection
+- Show a thank-you message after feedback submission
+- Responsive layout for desktop and mobile devices
+- Simple and intuitive user experience
+
+---
+
+## 📖 Learning Outcomes
+
+- HTML page structure
+- CSS styling and layouts
+- JavaScript DOM Manipulation
+- Event Handling
+- Responsive Web Design
+- User Interaction
+
+---
+
+## 🔮 Future Enhancements
+
+- 💾 Store feedback using Local Storage
+- 📊 Display feedback statistics
+- 🌙 Dark mode support
+- 🌐 Backend integration for storing feedback
+- ⭐ Rating system with stars
+- 📈 Admin dashboard to view submitted feedback
+
+---
+
+## 🌐 Live Demo
+
+https://supraja-1401.github.io/Feedback_Application/
+
+---
+
+## 📸 Screenshot
+
+Add a screenshot of your application here.
+
+Example:
+
+```text
+images/feedback-app.png
+```
+
+---
+
+## 👩‍💻 Author
+
+**Supraja Nayineni**
+
+- GitHub: https://github.com/Supraja-1401
+
+---
+
+## 📄 License
+
+This project is developed for learning and educational purposes.
+
 ## Learn More
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
